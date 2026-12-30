@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цветочный дом в Витязево — свежие букеты и доставка цветов по Анапе | 90 минут</title>
+<meta name="description" content="Цветочный дом — цветочная мастерская в Витязево: свежие букеты, композиции и цветы поштучно, оформление свадеб и событий, доставка по Витязево и Анапе за 90 минут. Ул. Черноморская, 12.">
+<meta name="theme-color" content="#072C2B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Цветочный дом — цветы и букеты в Витязево">
+<meta property="og:description" content="Свежие букеты, композиции в коробках и цветы поштучно. Собираем в мастерской в Витязево и привозим по посёлку и Анапе за 90 минут.">
+<meta property="og:image" content="img/wide.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230E4A47'/%3E%3Cg fill='%23F3B949'%3E%3Ccircle cx='32' cy='20' r='8'/%3E%3Ccircle cx='43' cy='28' r='8'/%3E%3Ccircle cx='39' cy='41' r='8'/%3E%3Ccircle cx='25' cy='41' r='8'/%3E%3Ccircle cx='21' cy='28' r='8'/%3E%3C/g%3E%3Ccircle cx='32' cy='31' r='6' fill='%23E4573D'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css?v=3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Florist",
+  "name": "Цветочный дом",
+  "description": "Цветочная мастерская в Витязево: свежие букеты, композиции, цветы поштучно, оформление свадеб и событий, доставка по Витязево и Анапе за 90 минут.",
+  "telephone": "+79000000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "улица Черноморская, 12",
+    "addressLocality": "Витязево, Анапа",
+    "addressRegion": "Краснодарский край",
+    "addressCountry": "RU"
+  },
+  "openingHours": "Mo-Su 08:00-21:00",
+  "sameAs": ["https://vk.com/im"]
+}
+</script>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Цветочный дом — на начало страницы">
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 5c3 4 3 8 0 12-3-4-3-8 0-12Z"/>
+        <path d="M20 17c-5-4-10-3-12 0 3 4 8 4 12 0ZM20 17c5-4 10-3 12 0-3 4-8 4-12 0Z"/>
+        <path d="M20 17c-3-1-7 1-8 5 4 1 7-1 8-5ZM20 17c3-1 7 1 8 5-4 1-7-1-8-5Z"/>
+        <path d="M20 22v13"/>
+        <path d="M20 29c3-3 6-3 8 0-3 2-6 2-8 0Z"/>
+      </svg>
+      <span><b>Цветочный дом</b><small>Витязево · Анапа</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">О доме</a>
+      <a href="#prices">Цены</a>
+      <a href="#bouquets">Букеты</a>
+      <a href="#events">События</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="head-act">
+      <a class="head-tel" href="tel:+79000000000">+7 900 000-00-00</a>
+      <a class="btn btn-coral btn-sm head-cta" href="https://vk.com/im" target="_blank" rel="noopener">Написать</a>
+      <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero3d" id="hero3d" aria-label="Цветочный дом — свежие букеты в Витязево">
+    <div class="hero-sticky">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+      <canvas id="flower3d" aria-hidden="true"></canvas>
+
+      <figure class="hero-fallback" aria-hidden="true">
+        <img src="img/wide.jpg" alt="">
+        <figcaption>3D-цветок не загрузился — включите WebGL</figcaption>
+      </figure>
+
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-rail" aria-hidden="true">Витязево · ул. Черноморская, 12</div>
+
+      <div class="wrap hero-wrap">
+        <div class="hero-copy">
+          <p class="hero-kicker">Цветочный дом · Витязево</p>
+          <h1 class="hero-title">
+            <span class="t1">Цветы</span>
+            <span class="t2">для главных</span>
+            <span class="t3"><em>моментов</em></span>
+          </h1>
+          <p class="hero-sub">Свежие букеты, композиции и цветы поштучно. Собираем в мастерской в Витязево и привозим по посёлку и Анапе за 90 минут.<span class="more"> К свиданию, дню рождения, на море или просто чтобы порадовать — подберём состав под повод и бюджет.</span></p>
+          <div class="hero-cta">
+            <a class="btn btn-coral" href="https://vk.com/im" target="_blank" rel="noopener">Заказать букет <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="#prices">Цены на цветы</a>
+          </div>
+          <div class="hero-chips" aria-hidden="true">
+            <span class="chip"><i></i>Доставка 90 минут</span>
+            <span class="chip">Букет от 1 500 ₽</span>
+            <span class="chip">08:00–21:00 без выходных</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap hero-meta">
+        <a class="hero-scroll" href="#about" aria-label="Листайте к содержанию">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ribbon" aria-hidden="true">
+    <div class="ticker">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Доставка 90 минут</span><i>✿</i><span>Букеты на заказ</span><i>✿</i><span>Свежие поставки каждую неделю</span><i>✿</i><span>Свадьбы и события</span><i>✿</i><span>Самовывоз бесплатно</span><i>✿</i><span>Открытка в подарок</span><i>✿</i>
+        </div>
+        <div class="ticker-group">
+          <span>Доставка 90 минут</span><i>✿</i><span>Букеты на заказ</span><i>✿</i><span>Свежие поставки каждую неделю</span><i>✿</i><span>Свадьбы и события</span><i>✿</i><span>Самовывоз бесплатно</span><i>✿</i><span>Открытка в подарок</span><i>✿</i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section sec-light" id="about">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">01</span><span class="tag">О мастерской</span></div>
+      <div class="manifest">
+        <div class="manifest-copy">
+          <h2 class="manifest-big" data-reveal>Цветочный дом в Витязево, <em>где пахнет морем и цветами</em></h2>
+          <div class="manifest-side">
+            <p data-reveal style="--d:.08s">«Цветочный дом» — небольшая семейная мастерская в Витязево. Каждую неделю привозим свежие цветы из Анапы и с материка: розы, пионы, гортензии, эустому и сезонную зелень.</p>
+            <p data-reveal style="--d:.16s">Собираем букеты, корзины и композиции в коробках — для свиданий, дней рождения, свадеб и просто чтобы порадовать близких. Привозим к отелю, на пляж или домой.</p>
+            <a class="link-arrow" href="#events" data-reveal style="--d:.24s">Свадьбы и оформление <span>↗</span></a>
+          </div>
+        </div>
+        <figure class="about-visual" data-reveal style="--d:.1s">
+          <img src="img/hero.jpg" alt="Букет в нежных пастельных тонах в руках флориста" loading="lazy">
+          <figcaption><span>Собрано вручную</span><b>в Витязево</b></figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat" data-reveal><b>90</b><span>минут — доставка по Витязево и Анапе</span></div>
+        <div class="stat" data-reveal style="--d:.08s"><b><small>от</small> 1 500 ₽</b><span>авторский букет под ключ</span></div>
+        <div class="stat" data-reveal style="--d:.16s"><b>30<i>+</i></b><span>видов цветов и зелени каждую неделю</span></div>
+        <div class="stat" data-reveal style="--d:.24s"><b>7 дней</b><span>в неделю — работаем без выходных</span></div>
+      </div>
+    </div>
+    <div class="names" aria-hidden="true">
+      <div class="names-track">
+        <div class="names-group"><b>Пионы</b><i>✿</i><span>Лилии</span><i>✿</i><span>Гортензии</span><i>✿</i><b>Эустома</b><i>✿</i><span>Розы</span><i>✿</i><span>Хризантемы</span><i>✿</i><b>Гипсофила</b><i>✿</i><span>Тюльпаны</span><i>✿</i><span>Герберы</span><i>✿</i><span>Ирисы</span><i>✿</i><span>Альстромерии</span><i>✿</i><span>Гвоздики</span><i>✿</i></div>
+        <div class="names-group"><b>Пионы</b><i>✿</i><span>Лилии</span><i>✿</i><span>Гортензии</span><i>✿</i><b>Эустома</b><i>✿</i><span>Розы</span><i>✿</i><span>Хризантемы</span><i>✿</i><b>Гипсофила</b><i>✿</i><span>Тюльпаны</span><i>✿</i><span>Герберы</span><i>✿</i><span>Ирисы</span><i>✿</i><span>Альстромерии</span><i>✿</i><span>Гвоздики</span><i>✿</i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-dark sec-raise" id="prices">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">02</span><span class="tag">Цены на неделю</span></div>
+      <div class="prices-head">
+        <h2 class="big" data-reveal>Наличие <em>и цены</em></h2>
+        <p class="prices-note" data-reveal style="--d:.1s">Цены указаны за стебель. Ассортимент обновляется каждую неделю — наличие и полный прайс пришлём в сообщениях или подскажем по телефону. Готовый букет — от 1 500 ₽.</p>
+      </div>
+
+      <div class="p-grid">
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Роза Эквадор — 250 рублей за стебель">
+          <span class="p-idx">01</span><span class="p-name">Роза «Эквадор»</span><span class="p-price">250 ₽<small>/ стебель</small></span><span class="p-note">Классика 60 см: красная, белая, кремовая</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Пион — 600 рублей за стебель">
+          <span class="p-idx">02</span><span class="p-name">Пион</span><span class="p-price">600 ₽<small>/ стебель</small></span><span class="p-note">Сезонный, плотный бутон</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Гортензия — 500 рублей за стебель">
+          <span class="p-idx">03</span><span class="p-name">Гортензия</span><span class="p-price">500 ₽<small>/ стебель</small></span><span class="p-note">Объёмная шапка для композиций</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Лилия — 400 рублей за стебель">
+          <span class="p-idx">04</span><span class="p-name">Лилия</span><span class="p-price">400 ₽<small>/ стебель</small></span><span class="p-note">Крупные соцветия, яркий аромат</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Эустома — 250 рублей за стебель">
+          <span class="p-idx">05</span><span class="p-name">Эустома</span><span class="p-price">250 ₽<small>/ стебель</small></span><span class="p-note">Нежная, похожая на розу</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Хризантема кустовая — 220 рублей за ветку">
+          <span class="p-idx">06</span><span class="p-name">Хризантема кустовая</span><span class="p-price">220 ₽<small>/ ветка</small></span><span class="p-note">Несколько соцветий на ветке</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Гербера — 200 рублей за стебель">
+          <span class="p-idx">07</span><span class="p-name">Гербера</span><span class="p-price">200 ₽<small>/ стебель</small></span><span class="p-note">Яркая и стойкая, для солнечных букетов</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Альстромерия — 200 рублей за стебель">
+          <span class="p-idx">08</span><span class="p-name">Альстромерия</span><span class="p-price">200 ₽<small>/ стебель</small></span><span class="p-note">Стойкая, для букетов и корзин</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Ирис — 150 рублей за стебель">
+          <span class="p-idx">09</span><span class="p-name">Ирис</span><span class="p-price">150 ₽<small>/ стебель</small></span><span class="p-note">Классика весенних букетов</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Тюльпан — 120 рублей за стебель">
+          <span class="p-idx">10</span><span class="p-name">Тюльпан</span><span class="p-price">120 ₽<small>/ стебель</small></span><span class="p-note">Сезонный, голландский</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Гипсофила — 250 рублей за ветку">
+          <span class="p-idx">11</span><span class="p-name">Гипсофила</span><span class="p-price">250 ₽<small>/ ветка</small></span><span class="p-note">Воздушная, для объёма</span>
+        </a>
+        <a class="p-card" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать: Гвоздика пастель — 120 рублей за стебель">
+          <span class="p-idx">12</span><span class="p-name">Гвоздика пастель</span><span class="p-price">120 ₽<small>/ стебель</small></span><span class="p-note">Пастельные оттенки</span>
+        </a>
+        <a class="p-card p-opt" href="https://vk.com/im" target="_blank" rel="noopener" aria-label="Заказать авторский букет от 1500 рублей">
+          <span class="p-idx">✦ под заказ</span>
+          <span class="p-name"><em>Букет на заказ</em></span>
+          <span class="p-price">от 1 500 ₽<small>/ букет</small></span>
+          <span class="p-note">Авторский микс в крафте, шляпной коробке или корзине — подберём состав под повод и бюджет</span>
+        </a>
+      </div>
+
+      <div class="p-foot">
+        <p>Цены из открытого прайса. Наличие меняется — уточняйте перед заказом, мы на связи ежедневно с 08:00 до 21:00.</p>
+        <div class="btns">
+          <a class="btn btn-coral btn-sm" href="https://vk.com/im" target="_blank" rel="noopener">Запросить полный прайс <span class="arr">→</span></a>
+          <a class="btn btn-ghost btn-sm" href="tel:+79000000000">Позвонить</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-light sec-raise" id="bouquets">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">03</span><span class="tag">Букеты из мастерской</span></div>
+      <div class="gallery-head">
+        <h2 class="big" data-reveal>Собрано <em>вручную</em></h2>
+        <p class="sec-lead" data-reveal style="--d:.1s">Несколько букетов и корзин из мастерской на Черноморской. Состав и настроение подбираем под повод и бюджет — от «просто так» до свадебного оформления.</p>
+      </div>
+
+      <div class="mosaic">
+        <figure class="m-item" data-reveal>
+          <span class="m-no">01</span>
+          <div class="m-ph"><img src="img/b1.jpg" alt="Корзина с пастельными цветами и атласными лентами" loading="lazy"></div>
+          <figcaption><b>Корзина «Море внутри»</b><span>пастельный микс и атласные ленты</span></figcaption>
+        </figure>
+        <figure class="m-item" data-reveal style="--d:.08s">
+          <span class="m-no">02</span>
+          <div class="m-ph"><img src="img/b2.jpg" alt="Букет в крафтовой упаковке с открыткой «Поздравляем!»" loading="lazy"></div>
+          <figcaption><b>Букет с открыткой</b><span>когда слов недостаточно</span></figcaption>
+        </figure>
+        <figure class="m-item" data-reveal style="--d:.16s">
+          <span class="m-no">03</span>
+          <div class="m-ph"><img src="img/b3.jpg" alt="Букет в тёплой персиковой палитре" loading="lazy"></div>
+          <figcaption><b>Персиковый закат</b><span>хризантемы, герберы, сухоцветы</span></figcaption>
+        </figure>
+        <figure class="m-item" data-reveal>
+          <span class="m-no">04</span>
+          <div class="m-ph"><img src="img/b4.jpg" alt="Корзина с красными розами и герберами" loading="lazy"></div>
+          <figcaption><b>Корзина «Бордо»</b><span>розы, герберы, хризантемы</span></figcaption>
+        </figure>
+        <figure class="m-item" data-reveal style="--d:.08s">
+          <span class="m-no">05</span>
+          <div class="m-ph"><img src="img/b5.jpg" alt="Летний букет в розовой шляпной коробке" loading="lazy"></div>
+          <figcaption><b>Летний микс</b><span>эустома, ромашки, зелень</span></figcaption>
+        </figure>
+        <figure class="m-item" data-reveal style="--d:.16s">
+          <span class="m-no">06</span>
+          <div class="m-ph"><img src="img/b6.jpg" alt="Букет в сиренево-розовой гамме" loading="lazy"></div>
+          <figcaption><b>Сиреневая гамма</b><span>сирень, гортензия, хризантемы</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-foot" data-reveal>
+        <span>Хотите что-то похожее? Опишите повод и бюджет — предложим состав.</span>
+        <a class="link-arrow" href="https://vk.com/im" target="_blank" rel="noopener">Обсудить букет <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="widequote" aria-label="О цветочном доме">
+    <div class="wrap">
+      <div class="wq-card" data-reveal>
+        <p class="wq-label">Цветочный дом · Витязево</p>
+        <blockquote>«Мы — <em>цветочная мастерская</em> в самом сердце Витязево. Каждый букет собираем вручную под настроение и повод — и привозим к вашей двери».</blockquote>
+        <p class="wq-sub">Свежие цветы, бережная упаковка и доставка за 90 минут — за этим к нам и приходят.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-light sec-band" id="events">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">04</span><span class="tag">События и оформление</span></div>
+      <div class="gallery-head">
+        <h2 class="big" data-reveal>Цветы <em>для особых дней</em></h2>
+        <p class="sec-lead" data-reveal style="--d:.1s">Оформляем свадьбы и предложения, украшаем кафе, отели и гостевые дома, собираем корпоративные подарки. Работаем по Витязево, Анапе и всему курорту.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-a" data-reveal>
+          <span class="b-tag">Букет на заказ</span>
+          <div>
+            <div class="b-big">от 1 500 ₽</div>
+            <div class="b-unit">под ключ</div>
+          </div>
+          <p>Авторский букет или композиция в коробке: подберём цветы под повод, бюджет и настроение — и упакуем с открыткой.</p>
+          <a class="btn btn-coral" href="https://vk.com/im" target="_blank" rel="noopener">Собрать букет <span class="arr">→</span></a>
+        </article>
+        <article class="bento-b" data-reveal style="--d:.08s">
+          <span class="b-tag">Доставка</span>
+          <div><div class="b-big">90 <small>мин</small></div></div>
+          <p>по Витязево и Анапе — или бесплатный самовывоз из мастерской</p>
+        </article>
+        <article class="bento-c" data-reveal style="--d:.16s">
+          <span class="b-tag">Поставки</span>
+          <div><div class="b-big">Каждую<br>неделю</div></div>
+          <p>свежие цветы с плантаций и аукционов — к сезону и праздникам</p>
+        </article>
+        <article class="bento-d" data-reveal style="--d:.1s">
+          <span class="b-tag">Кому подходит</span>
+          <ul class="b-list">
+            <li>Свадьбы и предложения</li>
+            <li>Отели и гостевые дома</li>
+            <li>Кафе и рестораны</li>
+            <li>Фотосессии на море</li>
+            <li>Дни рождения и юбилеи</li>
+            <li>Корпоративные подарки</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-light" id="how">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">05</span><span class="tag">Как заказать</span></div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <span class="step-no">01</span>
+          <h3>Напишите или позвоните</h3>
+          <p>Расскажите повод, бюджет, дату и адрес — или выберите цветы из прайса. Подскажем, что есть в наличии сегодня.</p>
+        </div>
+        <div class="step" data-reveal style="--d:.1s">
+          <span class="step-no">02</span>
+          <h3>Соберём букет</h3>
+          <p>Предложим состав под ваш бюджет. Если какого-то цветка нет — заменим на равный и предупредим заранее.</p>
+        </div>
+        <div class="step" data-reveal style="--d:.2s">
+          <span class="step-no">03</span>
+          <h3>Доставим за 90 минут</h3>
+          <p>По Витязево и Анапе — или самовывоз из мастерской на ул. Черноморской, 12. Фото готового букета пришлём до отправки.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-dark sec-raise" id="delivery">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">06</span><span class="tag">Доставка и визит</span></div>
+      <div class="visit">
+        <div class="visit-left">
+          <h2 class="big" data-reveal>Привезём <em>за 90 минут</em></h2>
+          <div class="spec" data-reveal>
+            <div class="spec-row"><span>По Витязево</span><b>60–90 минут</b></div>
+            <div class="spec-row"><span>По Анапе и Джемете</span><b>90 минут</b></div>
+            <div class="spec-row"><span>Самовывоз из мастерской</span><b>бесплатно</b></div>
+            <div class="spec-row"><span>Свадьбы и оформление</span><b>по договорённости</b></div>
+            <div class="spec-row"><span>Оплата</span><b>карта · наличные · перевод</b></div>
+          </div>
+          <p class="fine" data-reveal>Стоимость доставки зависит от адреса — назовём при заказе. Срочные заказы и доставку к конкретному времени лучше согласовать по телефону.</p>
+
+          <div class="msgbox" data-reveal>
+            <div class="msgbox-label">Готовое сообщение — скопируйте и отправьте</div>
+            <p id="msgTemplate">Здравствуйте! Хочу заказать букет. Повод: ______. Бюджет: ______. Дата и адрес: ______.</p>
+            <div class="msgbox-act">
+              <button class="btn btn-coral btn-sm" id="copyMsg" type="button">Скопировать текст</button>
+              <a class="btn btn-line btn-sm" href="https://vk.com/im" target="_blank" rel="noopener">Открыть чат VK <span class="arr">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="visit-card" id="contacts" data-reveal style="--d:.12s">
+          <svg class="vc-stamp" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="stampCircle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
+            <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text font-size="8" letter-spacing="1.4" fill="currentColor" font-family="Manrope, Segoe UI, sans-serif" font-weight="700">
+              <textPath href="#stampCircle">ЦВЕТОЧНЫЙ ДОМ • ВИТЯЗЕВО • АНАПА • </textPath>
+            </text>
+            <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M60 45c4 5 4 10 0 15-4-5-4-10 0-15Z"/>
+              <path d="M60 60c-6-5-12-4-15 0 4 5 10 5 15 0ZM60 60c6-5 12-4 15 0-4 5-10 5-15 0Z"/>
+              <path d="M60 61v15"/>
+            </g>
+          </svg>
+          <div class="vc-label">Мастерская и шоурум</div>
+          <div class="vc-addr">ул. Черноморская,<br><em>12</em></div>
+          <div class="vc-city">Витязево, Анапа</div>
+          <a class="vc-map" href="https://yandex.ru/maps/?text=%D0%92%D0%B8%D1%82%D1%8F%D0%B7%D0%B5%D0%B2%D0%BE%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2C%2012" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a>
+          <div class="vc-div"></div>
+          <div class="vc-tel">
+            <a href="tel:+79000000000">+7 900 000-00-00</a>
+            <a href="tel:+78612000000">+7 861 200-00-00</a>
+          </div>
+          <div class="vc-hours">Ежедневно · 08:00–21:00. В сезон и праздники бронируйте доставку к нужному времени заранее.</div>
+          <div class="vc-social"><a href="https://vk.com/im" target="_blank" rel="noopener">Написать в VK ↗</a></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-light sec-raise" id="faq">
+    <div class="wrap">
+      <div class="sec-top" data-reveal><span class="no">07</span><span class="tag">Вопросы</span></div>
+      <div class="faq-grid">
+        <div class="faq-side">
+          <h2 class="big" data-reveal>Частые <em>вопросы</em></h2>
+          <p data-reveal style="--d:.08s">Не нашли ответ? Напишите нам в сообщения — отвечаем ежедневно с 08:00 до 21:00.</p>
+          <a class="btn btn-sea" href="https://vk.com/im" target="_blank" rel="noopener" data-reveal style="--d:.16s">Задать вопрос <span class="arr">→</span></a>
+        </div>
+        <div class="faq" data-reveal>
+          <details>
+            <summary>Можно заказать букет на сегодня? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Да, если нужные цветы есть в наличии. Напишите или позвоните — подскажем, что есть, и соберём букет. Доставка по Витязево занимает 60–90 минут.</p>
+          </details>
+          <details>
+            <summary>Доставляете ли вы в Анапу и другие посёлки? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Да, доставляем по Анапе, Джемете, Су-Псеху и Красному Кургану. Стоимость зависит от адреса — назовём при заказе.</p>
+          </details>
+          <details>
+            <summary>Сколько стоит доставка? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Зависит от адреса. Самовывоз из мастерской на ул. Черноморской, 12 — бесплатно. Точную стоимость назовём при заказе.</p>
+          </details>
+          <details>
+            <summary>Можно привезти букет к отелю или на пляж? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Конечно. Привезём к отелю, гостевому дому, кафе или прямо на пляж. Если получатель без телефона — предупредите заранее, согласуем встречу по времени.</p>
+          </details>
+          <details>
+            <summary>Делаете ли вы оформление свадеб? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Да: букет невесты, бутоньерки, арки, композиции на столы и оформление выездной церемонии. Условия и состав обсуждаем индивидуально — напишите дату и площадку.</p>
+          </details>
+          <details>
+            <summary>Как оплатить заказ? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Картой, наличными или переводом. Для крупных и свадебных заказов условия и предоплату согласовываем отдельно.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot sec-raise">
+  <div class="wrap">
+    <div class="foot-cta" data-reveal>
+      <h2>Нужны цветы <em>сегодня?</em></h2>
+      <div class="btns">
+        <a class="btn btn-coral" href="https://vk.com/im" target="_blank" rel="noopener">Написать в VK <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="tel:+79000000000">+7 900 000-00-00</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="Цветочный дом — наверх">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 5c3 4 3 8 0 12-3-4-3-8 0-12Z"/>
+            <path d="M20 17c-5-4-10-3-12 0 3 4 8 4 12 0ZM20 17c5-4 10-3 12 0-3 4-8 4-12 0Z"/>
+            <path d="M20 17c-3-1-7 1-8 5 4 1 7-1 8-5ZM20 17c3-1 7 1 8 5-4 1-7-1-8-5Z"/>
+            <path d="M20 22v13"/>
+            <path d="M20 29c3-3 6-3 8 0-3 2-6 2-8 0Z"/>
+          </svg>
+          <span><b>Цветочный дом</b><small>Витязево · Анапа</small></span>
+        </a>
+        <p>Свежие букеты, композиции и цветы поштучно с доставкой по Витязево и Анапе за 90 минут.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <a href="#about">О мастерской</a>
+        <a href="#prices">Цены на цветы</a>
+        <a href="#bouquets">Букеты из мастерской</a>
+        <a href="#events">События и оформление</a>
+        <a href="#delivery">Доставка и контакты</a>
+      </div>
+      <div>
+        <h4>Связаться</h4>
+        <a href="tel:+79000000000">+7 900 000-00-00</a>
+        <a href="tel:+78612000000">+7 861 200-00-00</a>
+        <a href="https://vk.com/im" target="_blank" rel="noopener">Написать в VK</a>
+        <p>Витязево, ул. Черноморская, 12</p>
+      </div>
+    </div>
+    <div class="foot-word" aria-hidden="true">Цветочный дом</div>
+    <div class="foot-bottom">
+      <span>© 2026 Цветочный дом · Витязево</span>
+      <span>Цветочная мастерская · ул. Черноморская, 12</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" id="fab">
+  <div class="fab-panel" id="fabPanel" role="dialog" aria-label="Связаться с Цветочным домом">
+    <button class="fab-close" id="fabClose" type="button" aria-label="Закрыть">×</button>
+    <h4>Цветочный дом</h4>
+    <div class="sub">Цветы · Витязево</div>
+    <div class="fab-list">
+      <a href="https://vk.com/im" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="m4 7 8 6 8-6"/></svg>
+        Написать в VK
+      </a>
+      <a href="tel:+79000000000">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+        +7 900 000-00-00
+      </a>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+        Витязево · ул. Черноморская, 12
+      </div>
+    </div>
+    <a class="fab-cta" href="https://vk.com/im" target="_blank" rel="noopener">Написать в VK</a>
+  </div>
+  <button class="fab-btn" id="fabBtn" type="button" aria-expanded="false" aria-controls="fabPanel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12a9 9 0 1 1-3.8-7.3L21 4l-1 4.4A9 9 0 0 1 21 12Z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></svg>
+    Написать
+  </button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="flower3d.js?v=2"></script>
+<script src="site.js?v=2"></script>
+</body>
+</html>
